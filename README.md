@@ -1,50 +1,321 @@
-# QAForge AI 🚀
+# 🚀 TestPilot AI
 
-QAForge AI is a production-grade, AI-powered Software Development in Test (SDET) platform. It allows QA engineers to perform automated website and chatbot testing using intelligent heuristics, Playwright, and multi-provider Large Language Models (LLMs).
+### AI-Powered Website & Chatbot Testing Platform
 
-## Features
+TestPilot AI is a full-stack AI-powered testing platform designed to automate website validation and chatbot quality evaluation. The platform leverages Playwright browser automation, FastAPI, PostgreSQL, and modern AI models to generate intelligent testing reports, identify issues, and provide actionable recommendations.
 
-- **Automated Website Testing:** Analyze load times, broken links, image accessibility (alt tags), console errors, and SEO compliance via automated Playwright execution.
-- **AI Chatbot Auditing:** Automatically detect and interact with web chatbot widgets, evaluate their intent accuracy, factual consistency, helpfulness, and safety.
-- **Multi-Provider AI Analysis:** Fallback waterfall architecture utilizing Groq, DeepSeek API, and OpenRouter to ensure 99.9% uptime for AI evaluations.
-- **PDF Reporting:** Automatically generate enterprise-grade PDF reports detailing test scores, failure analyses, transcripts, and screenshots.
-- **Single-Command Startup:** Run the entire stack (React frontend and FastAPI backend) concurrently.
+---
 
-## Architecture
+## 📌 Overview
 
-- **Frontend:** React + Vite, Recharts, Lucide Icons, CSS Modules
-- **Backend:** FastAPI, SQLAlchemy, SQLite, Playwright, ReportLab, OpenAI Python SDK
-- **AI Providers:** Groq (Primary), DeepSeek (Fallback), OpenRouter (Final Fallback)
+Modern websites and AI chatbots require continuous quality monitoring to ensure reliability, performance, and user satisfaction.
 
-## Prerequisites
+TestPilot AI automates this process by:
 
-- Node.js (v18+)
-- Python (3.10+)
-- Chromium browser installed via Playwright (`playwright install chromium`)
+* Testing websites using real browser automation
+* Evaluating AI chatbots using conversational analysis
+* Generating AI-powered recommendations
+* Producing downloadable PDF reports
+* Storing historical test results for future analysis
 
-## Quickstart
+---
 
-1. Clone the repository.
-2. Ensure Python virtual environment is activated and dependencies are installed.
-3. Configure your API keys. Create a `.env` file in the `backend/` directory:
+## ✨ Key Features
 
-```env
-GROQ_API_KEY=your_groq_key
-DEEPSEEK_API_KEY=your_deepseek_key
-OPENROUTER_API_KEY=your_openrouter_key
+### 🌐 Website Testing
+
+Perform automated website quality validation using Playwright.
+
+Checks include:
+
+* HTTP Status Validation
+* Page Load Time Analysis
+* Broken Link Detection
+* Button Detection
+* Form Detection
+* Image Validation
+* Console Error Monitoring
+* Screenshot Capture
+* Health Score Generation
+* AI-Based Recommendations
+
+---
+
+### 🤖 AI Chatbot Testing
+
+Evaluate chatbot performance using automated conversational testing.
+
+Capabilities:
+
+* Automatic Chatbot Detection
+* Automated Prompt Execution
+* Response Collection
+* Intent Accuracy Analysis
+* Response Relevance Evaluation
+* Context Retention Assessment
+* Hallucination Risk Detection
+* Helpfulness Scoring
+* Professional Tone Analysis
+* AI-Generated Recommendations
+
+---
+
+### 📄 Smart PDF Reporting
+
+Generate professional reports containing:
+
+#### Website Testing Reports
+
+* Executive Summary
+* Website Metrics
+* Issues Found
+* AI Recommendations
+* Screenshot Evidence
+
+#### Chatbot Testing Reports
+
+* Conversation Transcript
+* Evaluation Scores
+* Failure Analysis
+* Improvement Suggestions
+* AI Summary
+
+---
+
+### 🧠 Multi-AI Provider Architecture
+
+The platform supports automatic AI provider failover.
+
+Priority Order:
+
+1. Groq
+2. DeepSeek
+3. OpenRouter
+
+If one provider becomes unavailable or exceeds usage limits, the system automatically switches to the next available provider.
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+* React.js
+* Vite
+* CSS Modules
+* Framer Motion
+* Recharts
+
+### Backend
+
+* FastAPI
+* SQLAlchemy
+* JWT Authentication
+
+### Database
+
+* PostgreSQL
+
+### Automation Testing
+
+* Playwright
+
+### AI Models
+
+* Groq
+* DeepSeek
+* OpenRouter
+
+### Reporting
+
+* ReportLab
+
+---
+
+## 📂 Project Structure
+
+```text
+TestPilot-AI/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── routers/
+│   ├── services/
+│   ├── models/
+│   ├── database/
+│   ├── main.py
+│   └── requirements.txt
+│
+├── .gitignore
+├── package.json
+└── README.md
 ```
 
-4. From the root directory, install concurrent dependencies:
+---
+
+## ⚙️ Installation
+
+### 1. Clone Repository
+
 ```bash
+git clone https://github.com/aishwarya18032006/TestPilot-AI.git
+
+cd TestPilot-AI
+```
+
+---
+
+### 2. Install Frontend Dependencies
+
+```bash
+cd frontend
+
 npm install
 ```
 
-5. Start the platform:
+---
+
+### 3. Install Backend Dependencies
+
+```bash
+cd ../backend
+
+pip install -r requirements.txt
+
+playwright install
+```
+
+---
+
+### 4. Configure Environment Variables
+
+Create:
+
+```env
+backend/.env
+```
+
+Add:
+
+```env
+DATABASE_URL=postgresql://postgres:password@localhost/qaforge
+
+JWT_SECRET_KEY=your_secret_key
+
+GROQ_API_KEY=your_groq_key
+
+DEEPSEEK_API_KEY=your_deepseek_key
+
+OPENROUTER_API_KEY=your_openrouter_key
+```
+
+---
+
+### 5. Run Application
+
+From project root:
+
 ```bash
 npm run dev
 ```
 
-The application will launch both the backend (http://localhost:8000) and the frontend (http://localhost:5173).
+Frontend:
 
-## License
-MIT License
+```text
+http://localhost:5173
+```
+
+Backend:
+
+```text
+http://localhost:8000
+```
+
+API Documentation:
+
+```text
+http://localhost:8000/docs
+```
+
+---
+
+## 🔍 Workflow
+
+### Website Testing
+
+```text
+Enter URL
+      ↓
+Playwright Browser Launch
+      ↓
+Website Analysis
+      ↓
+Metrics Collection
+      ↓
+Health Score Generation
+      ↓
+AI Recommendations
+      ↓
+PDF Report
+```
+
+### Chatbot Testing
+
+```text
+Enter Chatbot URL
+      ↓
+Chatbot Detection
+      ↓
+Automated Prompt Execution
+      ↓
+Response Collection
+      ↓
+AI Evaluation
+      ↓
+Performance Analysis
+      ↓
+PDF Report
+```
+
+---
+
+## 🎯 Use Cases
+
+* Website Quality Assurance
+* AI Chatbot Validation
+* Performance Testing
+* Automated Regression Testing
+* QA Automation Demonstrations
+* SDET Portfolio Projects
+* Hackathon Demonstrations
+
+---
+
+## 🚀 Future Enhancements
+
+* Accessibility Testing
+* Security Testing
+* Mobile Responsiveness Analysis
+* SEO Audit Engine
+* Multi-Language Chatbot Evaluation
+* Scheduled Automated Testing
+* Cloud Deployment Support
+
+---
+
+## 👩‍💻 Author
+
+**Aishwarya R**
+
+Final Year B.E. Computer Science Engineering
+
+GitHub:
+https://github.com/aishwarya18032006
+
+---
+
+## ⭐ If you found this project useful, consider giving it a star.

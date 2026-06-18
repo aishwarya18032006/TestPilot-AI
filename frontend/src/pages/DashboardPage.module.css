@@ -1,0 +1,207 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.statsGrid {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .statsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .statsGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.statCard {
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-light);
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.statHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.statTitle {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.iconWrapper {
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bgBlue { background-color: rgba(59, 130, 246, 0.1); }
+.textBlue { color: var(--color-blue-500); }
+
+.bgEmerald { background-color: rgba(16, 185, 129, 0.1); }
+.textEmerald { color: var(--color-emerald-500); }
+
+.bgRed { background-color: rgba(239, 68, 68, 0.1); }
+.textRed { color: var(--color-red-500); }
+
+.bgPurple { background-color: rgba(139, 92, 246, 0.1); }
+.textPurple { color: var(--color-purple-500); }
+
+.chartSection {
+  margin-top: 1.5rem;
+  height: 24rem;
+}
+
+.chartTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.actionsGrid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .actionsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.actionCard {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 2rem;
+}
+
+.actionHoverBg {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.actionCard:hover .actionHoverBg {
+  opacity: 1;
+}
+
+.actionBlueBg {
+  background: linear-gradient(to bottom right, rgba(59, 130, 246, 0.1), rgba(6, 182, 212, 0.1));
+}
+
+.actionPurpleBg {
+  background: linear-gradient(to bottom right, rgba(168, 85, 247, 0.1), rgba(217, 70, 239, 0.1));
+}
+
+.actionContent {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.actionIcon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.actionIconBlue {
+  background-color: rgba(59, 130, 246, 0.2);
+  color: var(--color-blue-400);
+}
+
+.actionIconPurple {
+  background-color: rgba(168, 85, 247, 0.2);
+  color: var(--color-purple-400);
+}
+
+.actionTitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.actionDesc {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  flex: 1;
+  line-height: 1.5;
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--color-primary-600);
+  color: var(--text-primary);
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+@media (min-width: 640px) {
+  .actionBtn {
+    width: auto;
+  }
+}
+
+.actionBtnBlue {
+  background-color: var(--color-blue-600);
+}
+
+.actionBtnBlue:hover {
+  background-color: var(--color-blue-500);
+}
+
+.actionBtnPurple {
+  background-color: var(--color-purple-600);
+}
+
+.actionBtnPurple:hover {
+  background-color: var(--color-purple-500);
+}

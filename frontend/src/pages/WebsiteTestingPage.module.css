@@ -1,0 +1,296 @@
+.container {
+  max-width: 48rem;
+  margin: 2.5rem auto 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.header {
+  text-align: center;
+}
+
+.iconWrapper {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem auto;
+}
+
+.iconWrapperBlue {
+  background-color: rgba(59, 130, 246, 0.2);
+  color: var(--color-blue-400);
+}
+
+.iconWrapperPurple {
+  background-color: rgba(168, 85, 247, 0.2);
+  color: var(--color-purple-400);
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 1.125rem;
+}
+
+.glassCard {
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-light);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 20px 25px -5px var(--shadow-color);
+}
+
+.tabBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  border: none;
+  background: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tabBtn:hover:not(.tabActive) {
+  color: var(--text-secondary);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-primary);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.inputIcon {
+  padding-left: 1rem;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+  color: var(--text-muted);
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 0.75rem 1rem;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+}
+
+.input:focus {
+  outline: none;
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.inputBlue:focus {
+  outline: none;
+  border-color: var(--color-blue-500);
+  box-shadow: 0 0 0 1px var(--color-blue-500);
+}
+
+.inputPurple:focus {
+  outline: none;
+  border-color: var(--color-purple-500);
+  box-shadow: 0 0 0 1px var(--color-purple-500);
+}
+
+.submitBtn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.75rem;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.submitBtnBlue {
+  background-color: var(--color-blue-600);
+  box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.25);
+}
+
+.submitBtnBlue:hover:not(:disabled) {
+  background-color: var(--color-blue-500);
+}
+
+.submitBtnPurple {
+  background-color: var(--color-purple-600);
+  box-shadow: 0 10px 15px -3px rgba(168, 85, 247, 0.25);
+}
+
+.submitBtnPurple:hover:not(:disabled) {
+  background-color: var(--color-purple-500);
+}
+
+.submitBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: var(--text-primary);
+  border-radius: 9999px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.historySection {
+  padding-top: 2rem;
+}
+
+.historyTitle {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.historyList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.historyItem {
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-light);
+  padding: 1rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.historyItem:hover {
+  background-color: var(--bg-secondary);
+}
+
+.historyItemLeft {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.historyIconWrapper {
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.historyIconEmerald {
+  color: var(--color-emerald-500);
+  background-color: rgba(16, 185, 129, 0.1);
+}
+
+.historyIconRed {
+  color: var(--color-red-500);
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.historyIconBlue {
+  color: var(--color-blue-500);
+  background-color: rgba(59, 130, 246, 0.1);
+}
+
+.historyIconPurple {
+  background-color: rgba(168, 85, 247, 0.1);
+  color: var(--color-purple-500);
+}
+
+.toggleInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.toggleTitle {
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.toggleDesc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+.historyItemTitle {
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.historyItemTime {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.historyItemRight {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.historyItemScore {
+  color: var(--color-emerald-400);
+  font-weight: 500;
+}
+
+.historyItemArrow {
+  color: var(--text-muted);
+}

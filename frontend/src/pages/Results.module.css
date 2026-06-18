@@ -1,0 +1,503 @@
+.headerRow {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .headerRow {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  transition: color 0.3s;
+  margin-bottom: 0.5rem;
+}
+
+.backLink:hover {
+  color: var(--text-secondary);
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.statusBadge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.badgeEmerald {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: var(--color-emerald-400);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.badgePurple {
+  background-color: rgba(168, 85, 247, 0.1);
+  color: var(--color-purple-400);
+  border: 1px solid rgba(168, 85, 247, 0.2);
+}
+
+.subtitle {
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.downloadBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-light);
+  transition: all 0.3s;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+.downloadBtn:hover {
+  background-color: var(--border-light);
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .metricsGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.metricCard {
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-light);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 15px -3px var(--shadow-color);
+}
+
+.borderEmerald { border-left: 4px solid var(--color-emerald-500); }
+.borderRed { border-left: 4px solid var(--color-red-500); }
+.borderOrange { border-left: 4px solid var(--color-orange-500); }
+.borderPurple { border-left: 4px solid var(--color-purple-500); }
+
+.metricLabel {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.metricValue {
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.metricSub {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+}
+
+.mainGrid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .mainGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.colSpan2 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .colSpan2 {
+    grid-column: span 2 / span 2;
+  }
+}
+
+.glassCard {
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-light);
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.cardTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.chartContainer {
+  height: 18rem;
+}
+
+.smallChartContainer {
+  height: 12rem;
+}
+
+.screenshotsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.screenshotItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.screenshotFrame {
+  aspect-ratio: 16 / 9;
+  background-color: var(--bg-primary);
+  border-radius: 0.75rem;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  overflow: hidden;
+  position: relative;
+}
+
+.screenshotBgRed {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.screenshotBadge {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.25rem 0.5rem;
+  background-color: rgba(239, 68, 68, 0.2);
+  color: var(--color-red-400);
+  font-size: 0.75rem;
+  border-radius: 0.25rem;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  font-weight: 500;
+}
+
+.browserHeader {
+  width: 100%;
+  height: 1rem;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  padding: 0 0.5rem;
+  gap: 0.25rem;
+  position: relative;
+  z-index: 10;
+}
+
+.browserDot {
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 9999px;
+}
+
+.dotRed { background-color: var(--color-red-500); }
+.dotYellow { background-color: var(--color-yellow-500); }
+.dotGreen { background-color: var(--color-emerald-500); }
+
+.screenshotContent {
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  position: relative;
+  z-index: 10;
+}
+
+.screenshotDesc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.sidebarStack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.legendRow {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legendDot {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+}
+
+.bgPrimary { background-color: var(--color-primary-500); }
+.legendText {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.issuesList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.issueRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light);
+}
+
+.issueLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.issueIconWrapper {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+}
+
+.bgOrange10 { background-color: rgba(249, 115, 22, 0.1); }
+.textOrange { color: var(--color-orange-500); }
+
+.bgRed10 { background-color: rgba(239, 68, 68, 0.1); }
+.textRed { color: var(--color-red-500); }
+
+.bgEmerald10 { background-color: rgba(16, 185, 129, 0.1); }
+.textEmerald { color: var(--color-emerald-500); }
+
+.bgBlue10 { background-color: rgba(59, 130, 246, 0.1); }
+.textBlue { color: var(--color-blue-500); }
+
+.bgYellow10 { background-color: rgba(234, 179, 8, 0.1); }
+.textYellow { color: var(--color-yellow-500); }
+
+.issueType {
+  font-weight: 500;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.issueCount {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Specific to Chatbot */
+.metricCardChatbot {
+  padding: 1rem;
+}
+
+.metricCardChatbot .metricLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.metricCardChatbot .metricValue {
+  font-size: 1.5rem;
+}
+
+.recommendationsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.recItem {
+  padding: 0.75rem;
+  background-color: var(--bg-primary);
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-light);
+}
+
+.recTitle {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.recDesc {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+.logsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.logCard {
+  padding: 1rem;
+  border-radius: 0.75rem;
+}
+
+.logCardFail {
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  background-color: rgba(239, 68, 68, 0.05);
+}
+
+.logCardPass {
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-primary);
+}
+
+.logHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.logIntent {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.5rem;
+  background-color: var(--bg-secondary);
+  border-radius: 0.25rem;
+  color: var(--text-secondary);
+  border: 1px solid var(--border-light);
+}
+
+.logIssue {
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 0.25rem 0.5rem;
+  background-color: rgba(239, 68, 68, 0.2);
+  color: var(--color-red-400);
+  border-radius: 0.25rem;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.logChat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.logRow {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.logAvatarU {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  background-color: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.logAvatarAI {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  background-color: var(--color-primary-900);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--color-primary-400);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.logBubbleU {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  padding: 0.75rem;
+  border-radius: 1rem;
+  border-top-left-radius: 0;
+  font-size: 0.875rem;
+  border: 1px solid var(--border-light);
+}
+
+.logBubbleAIFail {
+  color: var(--text-secondary);
+  padding: 0.75rem;
+  border-radius: 1rem;
+  border-top-left-radius: 0;
+  font-size: 0.875rem;
+  background-color: rgba(127, 29, 29, 0.2);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.logBubbleAIPass {
+  color: var(--text-secondary);
+  padding: 0.75rem;
+  border-radius: 1rem;
+  border-top-left-radius: 0;
+  font-size: 0.875rem;
+  background-color: rgba(76, 29, 149, 0.2);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+}

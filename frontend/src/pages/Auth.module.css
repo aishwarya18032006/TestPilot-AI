@@ -1,0 +1,295 @@
+.authContainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem 1rem;
+  background-color: var(--bg-primary);
+  color: var(--text-secondary);
+  position: relative;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .authContainer {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .authContainer {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.glowTopRight {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 24rem;
+  height: 24rem;
+  background-color: rgba(124, 58, 237, 0.1);
+  border-radius: 9999px;
+  filter: blur(64px);
+  pointer-events: none;
+}
+
+.glowBottomLeft {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 24rem;
+  height: 24rem;
+  background-color: rgba(37, 99, 235, 0.1);
+  border-radius: 9999px;
+  filter: blur(64px);
+  pointer-events: none;
+}
+
+.headerSection {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .headerSection {
+    margin: 0 auto;
+    max-width: 28rem;
+  }
+}
+
+.logoLink {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.logoIconWrapper {
+  padding: 0.5rem;
+  background: linear-gradient(to bottom right, var(--color-primary-500), var(--color-secondary-500));
+  border-radius: 0.75rem;
+  transition: all 0.3s;
+}
+
+.logoLink:hover .logoIconWrapper {
+  box-shadow: 0 10px 15px -3px rgba(139, 92, 246, 0.25);
+}
+
+.logoText {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+}
+
+.logoHighlight {
+  color: var(--color-primary-500);
+}
+
+.errorBanner {
+  background-color: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: var(--color-red-500);
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.title {
+  text-align: center;
+  font-size: 1.875rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  text-align: center;
+  font-size: 0.875rem;
+  margin-bottom: 2rem;
+}
+
+.textLink {
+  font-weight: 500;
+  color: var(--color-primary-400);
+  transition: color 0.3s;
+}
+
+.textLink:hover {
+  color: var(--color-primary-300);
+}
+
+.formSection {
+  margin-top: 2rem;
+  position: relative;
+  z-index: 10;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .formSection {
+    margin: 2rem auto 0 auto;
+    max-width: 28rem;
+  }
+}
+
+.glassCard {
+  background-color: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-light);
+  border-radius: 1rem;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 25px 50px -12px var(--shadow-color);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 1rem;
+  color: var(--text-muted);
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem 0.75rem 3rem;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-heavy);
+  border-radius: 0.5rem;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  transition: all 0.3s;
+}
+
+.inputHasRightIcon {
+  padding-right: 2.5rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 1px var(--color-primary-500);
+}
+
+.input::placeholder {
+  color: var(--text-muted);
+}
+
+.rightIconButton {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  padding-right: 0.75rem;
+  display: flex;
+  align-items: center;
+  color: var(--text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.rightIconButton:hover {
+  color: var(--text-secondary);
+}
+
+.actionsRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.checkboxLabel {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.checkbox {
+  height: 1rem;
+  width: 1rem;
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+
+.checkboxText {
+  margin-left: 0.5rem;
+  display: block;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  transition: color 0.3s;
+}
+
+.checkboxLabel:hover .checkboxText {
+  color: var(--text-secondary);
+}
+
+.submitBtn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  background: linear-gradient(to right, var(--color-primary-600), var(--color-secondary-600));
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.submitBtn:hover {
+  box-shadow: 0 10px 15px -3px rgba(139, 92, 246, 0.25);
+  transform: translateY(-2px);
+}
